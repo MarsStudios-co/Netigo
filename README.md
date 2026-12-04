@@ -100,7 +100,7 @@ Uygulamanın özel klasöründe. Program ekranından görüntüleyebilir veya pa
 **Eski Pusula kayıtlarım taşınır mı?**  
 Hayır. Netigo ayrı bir uygulama olarak kurulur; eski kayıtlar taşınmaz. İki uygulama aynı anda kullanılabilir.
 
-## 🆕 Sürüm notları — v1.0.0
+## 🆕 Sürüm notları — v0.0.5
 
 - İlk sürüm.
 - Günlük soru takibi, Netigo AI koç, fotoğraftan soru çözümü ve haftalık PDF program.
